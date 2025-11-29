@@ -1,0 +1,88 @@
+
+-create a repository
+-Initialize the repository
+-node_module,package.json,package_lock.json
+-Install express ---> npm i express
+-create  a server
+-listen to port number
+-write a request handler for /test,/hello
+-Install nodemon and update script inside package.json
+- order of the routes which is matters a lot
+-play with the routes propelry
+-order of the routes matter a lot
+//postman isntallation ans use it propelry
+-write a logic to handle the GET,POST,PATCH,DELETE API calls and test them on post man
+-explore routings and use ?,+,(),*,*in the routes
+-use of the regex /a/
+-reading the query params in the routings
+-reading the dynamic routes
+-create route handlers and play with the code how can i handle multiple routes
+-next()
+-how properly use the next() function during the routes
+-what is the middeleare and how express js handle these middelware
+-write the dummy middelware prpprly and handle it
+-create a free cluster  on mongodb offecial website (mongodb atlas)
+-connect your application to the database and 
+-install the mongoose liberary
+-take the connection string and connect server to the database properly
+-call the connectdb function and connect to database before starting application on 7777
+-create a userSchema and user node_module
+-add first data to the database
+-difference between the json and the javascript object
+-json always need a key value pair
+-add the express.json middelWare to your app
+-Make your signup Api dyanmic to recive data from the end user
+-User.findOne with duplicate email which one will the db returns
+-api get by email
+-API- feed-- get/feed whish can give you all the  data of the user
+-Api - get user by id try to find the user by the id of the user
+-create api which can update the user
+-delete,update,patch,get,put also make the all api which is required for any user
+-explore schematype option from the documention
+-add required,unique,lowercase,min,minLength,trim
+-add default
+-create a custom validate function for gender
+-Improve the db schema put all the approrite validation on each field in schema
+-API LAVEL validation on update the data
+-INSTALL validator
+-apply schema lavel validator
+-EXPLORE VALIDATOR LAVEL FUNCTION
+-apply validator on the email,password,and the url also
+-never trust the request.body
+-Validate data in signup api
+-Install bcrypt package
+-create a password using bcrypt.hash() and save the user with encrypted password
+-create the login api
+-compare the password and thow the error invalid creadential or password not validate
+-IN login api create a jwt token
+-inatall cookie parser
+-just send the dummy cookies to the user
+-create the get profile and check if you get the cookie back
+- in login API ,after the email and password varification create   the jwt token to the user in cookies
+
+-read the cookies inside your profile API and find the logged in 
+-userAuth middelware
+-Add the userAuth middeleare were in the profile api and new sendConnectionRequest Api
+Set the expiry of the JWT token and cookies to 7 days
+-create userSchema methods to getJWT()
+-create userSchema methods to comparepasswords
+-go and express tinder
+-Explore the tinder api
+-create the list of all the api
+-group multiple routes under the respective router
+-read the documentation of the express.router
+-Create a routes folder for manging auth ,profile,request router
+-IMPORT THESE router in app.js
+
+
+-Read the article on the compound index
+-read more about the index in the db
+-Why do we need an index
+-what is the advantage and disadvantage to creating the index
+-read more about the index in mongodb
+-create connectionRequestSchema
+-Send Connection Request api
+-THink about all the corner cases 
+-Mongodb query
+
+read about the ref and the populate
